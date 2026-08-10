@@ -139,7 +139,7 @@ Windows Task Scheduler for a fully unattended daily run.
 ```
 excel-vba-automation/
 ├── README.md
-├── ANALISIS-VBA.md            # (ES) Where VBA fits in my other repos
+├── MARKET-FIT.md              # Where this toolkit fits today: industries & use cases
 └── src/
     ├── modMain.bas            # Orchestrator
     ├── modConsolidation.bas   # Multi-file consolidation
